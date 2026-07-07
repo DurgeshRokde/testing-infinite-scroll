@@ -1,0 +1,14 @@
+.main-section {
+  /* display: flex; */
+  /* background-color: #ddd; */
+  text-align: center;
+  /* gap: 10px; */
+  overflow-y: auto;
+  width: 100%;
+}
+.main-card{
+  width: 500px;
+  height: 400px;
+  background-color: #ddd;
+  border-radius: 25px;
+}
